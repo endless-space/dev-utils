@@ -36,7 +36,12 @@ export async function streamChatCompletion(
       return;
     }
 
-    const reader = response.body!.getReader();
+    if (!response.body) {
+      onError(new Error("Response body is empty"));
+      return;
+    }
+
+    const reader = response.body.getReader();
     const decoder = new TextDecoder();
     let buffer = "";
 

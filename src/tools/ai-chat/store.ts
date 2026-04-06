@@ -169,7 +169,12 @@ export const useAiChatStore = create<AiChatStore>()(
                           ...s,
                           messages: s.messages.map((m) =>
                             m.id === assistantMsgId
-                              ? { ...m, content: `⚠ Error: ${errorMsg}` }
+                              ? {
+                                  ...m,
+                                  content: m.content
+                                    ? `${m.content}\n\n⚠ Error: ${errorMsg}`
+                                    : `⚠ Error: ${errorMsg}`,
+                                }
                               : m,
                           ),
                         }
