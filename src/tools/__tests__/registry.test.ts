@@ -3,7 +3,7 @@ import { tools, getToolById, getToolByPath } from "../registry";
 
 describe("tool registry", () => {
   it("has 6 tools registered", () => {
-    expect(tools).toHaveLength(6);
+    expect(tools).toHaveLength(7);
   });
 
   it("finds tool by id", () => {

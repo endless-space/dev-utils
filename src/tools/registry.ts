@@ -5,6 +5,7 @@ import {
   Hash,
   Kanban,
   Link,
+  MessageSquare,
   Palette,
   type LucideIcon,
 } from "lucide-react";
@@ -42,6 +43,14 @@ export const tools: ToolConfig[] = [
     description: "Task board with drag & drop",
     path: "/kanban",
     component: lazy(() => import("@/tools/kanban")),
+  },
+  {
+    id: "ai-chat",
+    name: "AI Chat",
+    icon: MessageSquare,
+    description: "Chat with AI assistant",
+    path: "/ai-chat",
+    component: lazy(() => import("@/tools/ai-chat")),
   },
   {
     id: "hash",
