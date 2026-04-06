@@ -1,24 +1,37 @@
-import { BrowserRouter, Routes, Route } from "react-router";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router";
+import { Suspense } from "react";
+import { AppShell } from "@/components/layout/AppShell";
+import { CommandPalette } from "@/components/layout/CommandPalette";
+import { tools } from "@/tools/registry";
 
-function Home() {
+function Loading() {
   return (
-    <div className="min-h-screen bg-background text-foreground flex items-center justify-center">
-      <div className="text-center">
-        <h1 className="text-2xl font-bold mb-2">Dev Utils</h1>
-        <p className="text-muted-foreground">Tauri v2 + React + TypeScript</p>
-      </div>
+    <div className="flex h-full items-center justify-center text-sm text-text-secondary">
+      Loading...
     </div>
   );
 }
 
-function App() {
+export default function App() {
   return (
     <BrowserRouter>
+      <CommandPalette />
       <Routes>
-        <Route path="/" element={<Home />} />
+        <Route element={<AppShell />}>
+          <Route index element={<Navigate to="/json-formatter" replace />} />
+          {tools.map((tool) => (
+            <Route
+              key={tool.id}
+              path={tool.path}
+              element={
+                <Suspense fallback={<Loading />}>
+                  <tool.component />
+                </Suspense>
+              }
+            />
+          ))}
+        </Route>
       </Routes>
     </BrowserRouter>
   );
 }
-
-export default App;

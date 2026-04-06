@@ -1,0 +1,23 @@
+# Dependencies
+
+node_modules/
+
+# Build output
+
+dist/
+dist-ssr/
+
+# Lock files (large, rarely useful for context)
+
+pnpm-lock.yaml
+
+# Tauri build artifacts
+
+src-tauri/target/
+src-tauri/Cargo.lock
+
+# Local env files
+
+_.local
+.env
+.env._

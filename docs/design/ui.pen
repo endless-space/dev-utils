@@ -4076,41 +4076,6 @@
                                   "fontWeight": "normal"
                                 }
                               ]
-                            },
-                            {
-                              "type": "frame",
-                              "id": "UDFdx",
-                              "name": "Run Btn",
-                              "fill": "$accent-primary",
-                              "cornerRadius": "$rounded-md",
-                              "gap": 4,
-                              "padding": [
-                                6,
-                                14
-                              ],
-                              "alignItems": "center",
-                              "children": [
-                                {
-                                  "type": "icon_font",
-                                  "id": "PT6YK",
-                                  "name": "runIcon",
-                                  "width": 12,
-                                  "height": 12,
-                                  "iconFontName": "play",
-                                  "iconFontFamily": "lucide",
-                                  "fill": "$foreground-inverse"
-                                },
-                                {
-                                  "type": "text",
-                                  "id": "X8USl",
-                                  "name": "runText",
-                                  "fill": "$foreground-inverse",
-                                  "content": "Run",
-                                  "fontFamily": "Geist",
-                                  "fontSize": 12,
-                                  "fontWeight": "600"
-                                }
-                              ]
                             }
                           ]
                         },
@@ -4251,6 +4216,936 @@
                     "mjHUz": {
                       "x": 34,
                       "y": 11
+                    },
+                    "KGMIH": {
+                      "width": "fill_container",
+                      "y": 17.5,
+                      "height": 1,
+                      "x": 143
+                    },
+                    "Zmcmn": {
+                      "x": 1008,
+                      "y": 11
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "B64p1",
+      "x": 1380,
+      "y": 1000,
+      "name": "Base64Tool",
+      "theme": {
+        "mode": "dark"
+      },
+      "clip": true,
+      "width": 1280,
+      "height": 800,
+      "fill": "$surface-primary",
+      "cornerRadius": "$rounded-lg",
+      "effect": [
+        {
+          "type": "shadow",
+          "shadowType": "outer",
+          "color": "#00000060",
+          "blur": 40
+        },
+        {
+          "type": "shadow",
+          "shadowType": "outer",
+          "color": "#00000030",
+          "offset": {
+            "x": 0,
+            "y": 20
+          },
+          "blur": 60
+        }
+      ],
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "B6H01",
+          "name": "Header Bar",
+          "width": "fill_container",
+          "height": 48,
+          "fill": "$surface-secondary",
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "$border-subtle"
+          },
+          "padding": [
+            0,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "B6H02",
+              "name": "Header Left",
+              "height": "fill_container",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "B6H03",
+                  "name": "Logo",
+                  "width": 28,
+                  "height": 28,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 135,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#A855F7",
+                        "position": 0
+                      },
+                      {
+                        "color": "#06B6D4",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": "$rounded-sm",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "B6H04",
+                      "name": "logoIcon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "terminal",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "B6H05",
+                  "name": "appTitle",
+                  "fill": "$foreground-primary",
+                  "content": "DevUtils",
+                  "fontFamily": "Geist",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.5
+                },
+                {
+                  "type": "text",
+                  "id": "B6H06",
+                  "name": "activeTool",
+                  "fill": "$foreground-tertiary",
+                  "content": "Base64 Encoder",
+                  "fontFamily": "Geist",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "B6H07",
+              "name": "headerSpacer",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "id": "B6H08",
+              "type": "ref",
+              "ref": "YMb58",
+              "name": "searchRef",
+              "x": 546.5
+            },
+            {
+              "type": "frame",
+              "id": "B6H09",
+              "name": "headerSpacer2",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "B6H10",
+              "name": "Header Right",
+              "height": "fill_container",
+              "gap": 6,
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "B6H11",
+                  "type": "ref",
+                  "ref": "FumL1",
+                  "name": "themeRef"
+                },
+                {
+                  "type": "frame",
+                  "id": "B6H12",
+                  "name": "settingsBtn",
+                  "width": 34,
+                  "height": 34,
+                  "fill": "$surface-tertiary",
+                  "cornerRadius": "$rounded-sm",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "$border-subtle"
+                  },
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "B6H13",
+                      "name": "settingsIcon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "settings",
+                      "iconFontFamily": "lucide",
+                      "fill": "$foreground-secondary"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "B6C01",
+          "name": "Content Area",
+          "width": "fill_container",
+          "height": "fill_container",
+          "children": [
+            {
+              "type": "frame",
+              "id": "B6S01",
+              "name": "Sidebar",
+              "width": 220,
+              "height": "fill_container",
+              "fill": "$surface-secondary",
+              "stroke": {
+                "align": "inside",
+                "thickness": {
+                  "right": 1
+                },
+                "fill": "$border-subtle"
+              },
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "B6S02",
+                  "name": "Tool List",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "padding": [
+                    8,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "id": "B6St1",
+                      "type": "ref",
+                      "ref": "oYWCG",
+                      "name": "tool1-json",
+                      "width": "fill_container",
+                      "x": 0,
+                      "y": 8,
+                      "height": 36,
+                      "descendants": {
+                        "xMSwP": {
+                          "x": 12,
+                          "y": 9
+                        },
+                        "J8oTS": {
+                          "x": 40,
+                          "y": 9.5
+                        }
+                      }
+                    },
+                    {
+                      "id": "B6St2",
+                      "type": "ref",
+                      "ref": "oYWCG",
+                      "name": "tool2-base64",
+                      "width": "fill_container",
+                      "x": 0,
+                      "y": 46,
+                      "fill": "$accent-primary-dim",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "left": 2
+                        },
+                        "fill": "$accent-primary"
+                      },
+                      "height": 36,
+                      "descendants": {
+                        "xMSwP": {
+                          "x": 12,
+                          "y": 9
+                        },
+                        "J8oTS": {
+                          "x": 40,
+                          "y": 9.5
+                        }
+                      }
+                    },
+                    {
+                      "id": "B6St3",
+                      "type": "ref",
+                      "ref": "oYWCG",
+                      "name": "tool3-hash",
+                      "width": "fill_container",
+                      "x": 0,
+                      "y": 84,
+                      "height": 36,
+                      "descendants": {
+                        "xMSwP": {
+                          "x": 12,
+                          "y": 9
+                        },
+                        "J8oTS": {
+                          "x": 40,
+                          "y": 9.5
+                        }
+                      }
+                    },
+                    {
+                      "id": "B6St4",
+                      "type": "ref",
+                      "ref": "oYWCG",
+                      "name": "tool4-url",
+                      "width": "fill_container",
+                      "x": 0,
+                      "y": 122,
+                      "height": 36,
+                      "descendants": {
+                        "xMSwP": {
+                          "x": 12,
+                          "y": 9
+                        },
+                        "J8oTS": {
+                          "x": 40,
+                          "y": 9.5
+                        }
+                      }
+                    },
+                    {
+                      "id": "B6St5",
+                      "type": "ref",
+                      "ref": "oYWCG",
+                      "name": "tool5-color",
+                      "width": "fill_container",
+                      "x": 0,
+                      "y": 160,
+                      "height": 36,
+                      "descendants": {
+                        "xMSwP": {
+                          "x": 12,
+                          "y": 9
+                        },
+                        "J8oTS": {
+                          "x": 40,
+                          "y": 9.5
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "B6S03",
+                  "name": "sidebarSpacer",
+                  "width": "fill_container",
+                  "height": "fill_container"
+                },
+                {
+                  "id": "B6S04",
+                  "type": "ref",
+                  "ref": "3MQIr",
+                  "name": "collapseRef",
+                  "width": "fill_container",
+                  "x": 0,
+                  "y": 716,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "height": 36,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": {
+                      "top": 1
+                    },
+                    "fill": "$border-default"
+                  },
+                  "descendants": {
+                    "etc13": {
+                      "x": 72,
+                      "y": 9
+                    },
+                    "4w9A5": {
+                      "x": 100,
+                      "y": 10
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "B6M01",
+              "name": "Main Area",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "B6W01",
+                  "name": "Tool Workspace",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "B6T01",
+                      "name": "Toolbar",
+                      "width": "fill_container",
+                      "fill": "$surface-secondary",
+                      "cornerRadius": "$rounded-md",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$border-default"
+                      },
+                      "gap": 8,
+                      "padding": [
+                        8,
+                        12
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "B6T02",
+                          "name": "Mode Group",
+                          "fill": "$surface-tertiary",
+                          "cornerRadius": "$rounded-sm",
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 1,
+                            "fill": "$border-subtle"
+                          },
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "B6T03",
+                              "name": "Encode Btn",
+                              "fill": "$accent-primary",
+                              "cornerRadius": "$rounded-sm",
+                              "gap": 4,
+                              "padding": [
+                                6,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "B6T04",
+                                  "name": "encodeIcon",
+                                  "width": 12,
+                                  "height": 12,
+                                  "iconFontName": "lock",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$foreground-inverse"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "B6T05",
+                                  "name": "encodeText",
+                                  "fill": "$foreground-inverse",
+                                  "content": "Encode",
+                                  "fontFamily": "Geist",
+                                  "fontSize": 12,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "B6T06",
+                              "name": "Decode Btn",
+                              "cornerRadius": "$rounded-sm",
+                              "gap": 4,
+                              "padding": [
+                                6,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "B6T07",
+                                  "name": "decodeIcon",
+                                  "width": 12,
+                                  "height": 12,
+                                  "iconFontName": "unlock",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "$foreground-secondary"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "B6T08",
+                                  "name": "decodeText",
+                                  "fill": "$foreground-secondary",
+                                  "content": "Decode",
+                                  "fontFamily": "Geist",
+                                  "fontSize": 12,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "B6T09",
+                          "name": "Sep1",
+                          "width": 1,
+                          "height": 24,
+                          "fill": "$border-default"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "B6T10",
+                          "name": "Auto Badge",
+                          "fill": "$accent-primary-dim",
+                          "cornerRadius": "$rounded-sm",
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 1,
+                            "fill": "$accent-primary"
+                          },
+                          "gap": 4,
+                          "padding": [
+                            4,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "B6T11",
+                              "name": "autoIcon",
+                              "width": 10,
+                              "height": 10,
+                              "iconFontName": "sparkles",
+                              "iconFontFamily": "lucide",
+                              "fill": "$accent-primary"
+                            },
+                            {
+                              "type": "text",
+                              "id": "B6T12",
+                              "name": "autoText",
+                              "fill": "$accent-primary",
+                              "content": "Auto",
+                              "fontFamily": "Geist",
+                              "fontSize": 11,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "B6T13",
+                          "name": "toolbarSpacer",
+                          "width": "fill_container",
+                          "height": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "B6T14",
+                          "name": "Clear Btn",
+                          "fill": "$surface-tertiary",
+                          "cornerRadius": "$rounded-sm",
+                          "gap": 4,
+                          "padding": [
+                            4,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "B6T15",
+                              "name": "clearIcon",
+                              "width": 10,
+                              "height": 10,
+                              "iconFontName": "x",
+                              "iconFontFamily": "lucide",
+                              "fill": "$foreground-tertiary"
+                            },
+                            {
+                              "type": "text",
+                              "id": "B6T16",
+                              "name": "clearText",
+                              "fill": "$foreground-tertiary",
+                              "content": "Clear",
+                              "fontFamily": "Geist",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "B6T17",
+                          "name": "Copy Btn",
+                          "fill": "$surface-tertiary",
+                          "cornerRadius": "$rounded-sm",
+                          "gap": 4,
+                          "padding": [
+                            4,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "B6T18",
+                              "name": "copyIcon",
+                              "width": 10,
+                              "height": 10,
+                              "iconFontName": "copy",
+                              "iconFontFamily": "lucide",
+                              "fill": "$foreground-tertiary"
+                            },
+                            {
+                              "type": "text",
+                              "id": "B6T19",
+                              "name": "copyText",
+                              "fill": "$foreground-tertiary",
+                              "content": "Copy",
+                              "fontFamily": "Geist",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "B6E01",
+                      "name": "Editor Area",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "B6E02",
+                          "name": "Input Panel",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "$surface-secondary",
+                          "cornerRadius": "$rounded-md",
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 1,
+                            "fill": "$border-default"
+                          },
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "B6E03",
+                              "name": "Input Header",
+                              "width": "fill_container",
+                              "stroke": {
+                                "align": "inside",
+                                "thickness": {
+                                  "bottom": 1
+                                },
+                                "fill": "$border-subtle"
+                              },
+                              "padding": [
+                                8,
+                                12
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "B6E04",
+                                  "name": "inputHeaderLeft",
+                                  "gap": 6,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon_font",
+                                      "id": "B6E05",
+                                      "name": "inputIcon",
+                                      "width": 14,
+                                      "height": 14,
+                                      "iconFontName": "file-text",
+                                      "iconFontFamily": "lucide",
+                                      "fill": "$foreground-secondary"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "B6E06",
+                                      "name": "inputTitle",
+                                      "fill": "$foreground-primary",
+                                      "content": "Input",
+                                      "fontFamily": "Geist",
+                                      "fontSize": 13,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "B6E07",
+                                  "name": "Clear Input Btn",
+                                  "fill": "$surface-tertiary",
+                                  "cornerRadius": "$rounded-sm",
+                                  "gap": 4,
+                                  "padding": [
+                                    4,
+                                    8
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon_font",
+                                      "id": "B6E08",
+                                      "name": "clearInputIcon",
+                                      "width": 10,
+                                      "height": 10,
+                                      "iconFontName": "x",
+                                      "iconFontFamily": "lucide",
+                                      "fill": "$foreground-tertiary"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "B6E09",
+                                      "name": "clearInputText",
+                                      "fill": "$foreground-tertiary",
+                                      "content": "Clear",
+                                      "fontFamily": "Geist",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "B6E10",
+                              "name": "Input Content",
+                              "clip": true,
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "layout": "vertical",
+                              "padding": 12,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "B6E11",
+                                  "name": "inputText",
+                                  "fill": "$foreground-primary",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Hello, World!",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "JetBrains Mono",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "B6E12",
+                          "name": "Output Panel",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "$surface-secondary",
+                          "cornerRadius": "$rounded-md",
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 1,
+                            "fill": "$border-default"
+                          },
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "B6E13",
+                              "name": "Output Header",
+                              "width": "fill_container",
+                              "stroke": {
+                                "align": "inside",
+                                "thickness": {
+                                  "bottom": 1
+                                },
+                                "fill": "$border-subtle"
+                              },
+                              "padding": [
+                                8,
+                                12
+                              ],
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "B6E14",
+                                  "name": "outputHeaderLeft",
+                                  "gap": 6,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon_font",
+                                      "id": "B6E15",
+                                      "name": "outputIcon",
+                                      "width": 14,
+                                      "height": 14,
+                                      "iconFontName": "file-code",
+                                      "iconFontFamily": "lucide",
+                                      "fill": "$accent-primary"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "B6E16",
+                                      "name": "outputTitle",
+                                      "fill": "$foreground-primary",
+                                      "content": "Output",
+                                      "fontFamily": "Geist",
+                                      "fontSize": 13,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "B6E17",
+                                  "name": "Copy Output Btn",
+                                  "fill": "$surface-tertiary",
+                                  "cornerRadius": "$rounded-sm",
+                                  "gap": 4,
+                                  "padding": [
+                                    4,
+                                    8
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "icon_font",
+                                      "id": "B6E18",
+                                      "name": "copyOutputIcon",
+                                      "width": 10,
+                                      "height": 10,
+                                      "iconFontName": "copy",
+                                      "iconFontFamily": "lucide",
+                                      "fill": "$foreground-tertiary"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "B6E19",
+                                      "name": "copyOutputText",
+                                      "fill": "$foreground-tertiary",
+                                      "content": "Copy",
+                                      "fontFamily": "Geist",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "B6E20",
+                              "name": "Output Content",
+                              "clip": true,
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "layout": "vertical",
+                              "padding": 12,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "B6E21",
+                                  "name": "outputText",
+                                  "fill": "$accent-tertiary",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "SGVsbG8sIFdvcmxkIQ==",
+                                  "lineHeight": 1.6,
+                                  "fontFamily": "JetBrains Mono",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "B6SB1",
+                  "type": "ref",
+                  "ref": "F513c",
+                  "name": "statusRef",
+                  "width": "fill_container",
+                  "y": 716,
+                  "height": 36,
+                  "x": 0,
+                  "descendants": {
+                    "mQnez": {
+                      "x": 12,
+                      "y": 15
+                    },
+                    "mjHUz": {
+                      "x": 34,
+                      "y": 11,
+                      "content": "Base64 Encoder"
                     },
                     "KGMIH": {
                       "width": "fill_container",
