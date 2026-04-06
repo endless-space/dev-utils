@@ -3,6 +3,7 @@ import {
   Braces,
   FileCode,
   Hash,
+  Kanban,
   Link,
   Palette,
   type LucideIcon,
@@ -33,6 +34,14 @@ export const tools: ToolConfig[] = [
     description: "Encode and decode Base64 strings",
     path: "/base64",
     component: lazy(() => import("@/tools/base64")),
+  },
+  {
+    id: "kanban",
+    name: "Kanban Board",
+    icon: Kanban,
+    description: "Task board with drag & drop",
+    path: "/kanban",
+    component: lazy(() => import("@/tools/kanban")),
   },
   {
     id: "hash",
