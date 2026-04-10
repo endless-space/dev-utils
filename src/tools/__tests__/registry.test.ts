@@ -2,8 +2,8 @@ import { describe, it, expect } from "vitest";
 import { tools, getToolById, getToolByPath } from "../registry";
 
 describe("tool registry", () => {
-  it("has 6 tools registered", () => {
-    expect(tools).toHaveLength(6);
+  it("has 7 tools registered", () => {
+    expect(tools).toHaveLength(7);
   });
 
   it("finds tool by id", () => {
