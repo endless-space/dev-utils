@@ -1,9 +1,9 @@
-import { useAppStore } from "@/stores/app-store";
-import { getToolById } from "@/tools/registry";
+import { useLocation } from "react-router";
+import { getToolByPath } from "@/tools/registry";
 
 export function StatusBar() {
-  const { activeToolId } = useAppStore();
-  const activeTool = getToolById(activeToolId);
+  const location = useLocation();
+  const activeTool = getToolByPath(location.pathname);
 
   return (
     <footer className="flex h-9 shrink-0 items-center border-t border-border bg-input-bg px-3">

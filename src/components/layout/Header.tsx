@@ -1,20 +1,21 @@
 import { useRef, useEffect } from "react";
+import { useLocation } from "react-router";
 import { useAppStore } from "@/stores/app-store";
 import { Moon, Sun, Search } from "lucide-react";
-import { getToolById } from "@/tools/registry";
+import { getToolByPath } from "@/tools/registry";
 
 export function Header() {
   const {
     theme,
     toggleTheme,
-    activeToolId,
     commandPaletteOpen,
     commandPaletteQuery,
     setCommandPaletteQuery,
     toggleCommandPalette,
     setCommandPaletteOpen,
   } = useAppStore();
-  const activeTool = getToolById(activeToolId);
+  const location = useLocation();
+  const activeTool = getToolByPath(location.pathname);
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {

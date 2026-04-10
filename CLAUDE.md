@@ -6,6 +6,17 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **dev-utils** — 开发者离线工具箱桌面应用。Tauri v2 + React 19 + TypeScript 6。提供 JSON Formatter、Base64 Encoder、Hash Generator、URL Encoder、Color Converter 等工具。UI 文本为英文，设计文档/计划为中文。
 
+## Approach
+
+- Think before acting. Read existing files before writing code.
+- Be concise in output but thorough in reasoning.
+- Prefer editing over rewriting whole files.
+- Do not re-read files you have already read unless the file may have changed.
+- Test your code before declaring done.
+- No sycophantic openers or closing fluff.
+- Keep solutions simple and direct.
+- User instructions always override this file.
+
 ## Commands
 
 ```bash

@@ -42,6 +42,7 @@ interface KanbanStore {
   ) => void;
   deleteCard: (cardId: string) => void;
   moveCard: (cardId: string, toColumnId: string, toIndex: number) => void;
+  moveColumn: (columnId: string, toIndex: number) => void;
 
   setSearchQuery: (query: string) => void;
   setFilterPriority: (priority: "low" | "medium" | "high" | null) => void;
@@ -218,6 +219,25 @@ export const useKanbanStore = create<KanbanStore>()(
 
         set({
           board: { ...board, columns: finalColumns, updated_at: now },
+        });
+      },
+
+      moveColumn: (columnId, toIndex) => {
+        const board = get().board;
+        const columns = [...board.columns];
+        const fromIndex = columns.findIndex((c) => c.id === columnId);
+        if (fromIndex === -1) return;
+
+        const [moved] = columns.splice(fromIndex, 1);
+        const clampedIndex = Math.min(toIndex, columns.length);
+        columns.splice(clampedIndex, 0, moved);
+
+        set({
+          board: {
+            ...board,
+            columns: columns.map((col, i) => ({ ...col, sort_order: i * 100 })),
+            updated_at: new Date().toISOString(),
+          },
         });
       },
 

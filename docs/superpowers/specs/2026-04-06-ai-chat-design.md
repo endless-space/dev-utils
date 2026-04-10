@@ -128,7 +128,7 @@ Store 内部持有 `AbortController` 实例用于中断 streaming。
 - **CORS 错误**：捕获并提示"请检查 API 服务是否允许浏览器跨域访问"
 - **Abort**：正常中断，保留已接收内容，不报错
 
-## UI 布局
+## UI 布局参考
 
 ```
 ┌─────────────────────────────────────────────────┐
@@ -221,11 +221,3 @@ pnpm tauri dev      # 手动验证：
                      # - Stop 按钮中断 streaming
                      # - 未配置 API 时友好提示
 ```
-
-## 未来考虑（v2）
-
-- Tauri HTTP proxy 解决 CORS 问题
-- SQLite 持久化替代 localStorage（支持大体积对话）
-- 多 Provider profile 切换
-- 对话导出（Markdown / JSON）
-- Token 计数显示

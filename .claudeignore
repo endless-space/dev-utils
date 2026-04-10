@@ -21,3 +21,4 @@ src-tauri/Cargo.lock
 _.local
 .env
 .env._
+.mcp.json
